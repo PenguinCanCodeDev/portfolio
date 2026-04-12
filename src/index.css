@@ -453,6 +453,16 @@ footer {
     color: #64748b;
 }
 
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--accent-hover);
+}
+
 .hidden {
     opacity: 0;
     transform: translateY(60px);
