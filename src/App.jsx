@@ -205,7 +205,10 @@ function App() {
       </section>
 
       <footer>
-        <p>&copy; 2026 Penguins Can Code. All Rights Reserved.</p>
+        <p>&copy; {new Date().getFullYear()}
+          <a href="https://penguinscancode.onrender.com/">Penguins Can Code.</a>
+          All Rights Reserved.
+        </p>
       </footer>
     </div>
   );
