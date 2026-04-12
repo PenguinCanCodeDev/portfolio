@@ -352,8 +352,8 @@ h2 {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(280px, 1fr));
-    gap: 26px;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
 }
 
 .project-card {
@@ -363,6 +363,9 @@ h2 {
     padding: 32px;
     transition: transform 0.35s ease, box-shadow 0.35s ease;
     position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .project-card:hover {
@@ -387,6 +390,13 @@ h2 {
     transform: scaleY(1);
 }
 
+.project-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
+}
+
 .project-content h3 {
     font-size: 1.6rem;
     margin-bottom: 12px;
@@ -397,6 +407,26 @@ h2 {
     font-size: 0.95rem;
     margin-bottom: 15px;
     font-weight: 700;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 20px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(14, 165, 233, 0.3);
+    padding-bottom: 2px;
+    width: fit-content;
+}
+
+.project-link:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    transform: translateX(5px);
 }
 
 .contact-card {

@@ -1,38 +1,60 @@
 import { motion } from 'framer-motion';
-import { Map, Brain, Smartphone, Keyboard, ArrowUpRight } from 'lucide-react';
+import { Brain, Smartphone, GraduationCap, QrCode, Utensils, Shield, ArrowUpRight } from 'lucide-react';
 
 const projects = [
   {
     id: 1,
-    title: "Veloce Logistics",
-    description: "A venture-ready platform with real-time location tracking, concurrent dispatch orchestration, and custom Firebase infrastructure.",
-    icon: <Map className="w-6 h-6 text-accent-blue" />,
-    tags: ["Real-time", "Firebase", "Mapping"],
+    title: "Waddle Network",
+    description: "A mobile-first P2P file sharing solution enabling seamless connectivity and offline data exchange anywhere.",
+    icon: <Smartphone className="w-6 h-6 text-accent-cyan" />,
+    tags: ["Mobile", "P2P", "Vercel"],
+    link: "https://waddle-waitlist-flax.vercel.app/",
     className: "md:col-span-2 md:row-span-2 h-[450px]"
   },
   {
     id: 2,
-    title: "Pancreatic Cancer Intelligence",
-    description: "Deep learning models for early pancreatic cancer detection, leveraging EfficientNet and ResNet 50 architectures.",
+    title: "Medical AI Predictor",
+    description: "Deep learning models for early pancreatic cancer detection, leveraging EfficientNet architectures to analyze medical signals.",
     icon: <Brain className="w-6 h-6 text-accent-purple" />,
     tags: ["Deep Learning", "Medical AI", "Python"],
+    link: "https://github.com/PenguinCanCodeDev/pancreatic-cancer-prediction",
     className: "md:col-span-1 md:row-span-1 h-[250px]"
   },
   {
     id: 3,
-    title: "Waddle Network",
-    description: "A mobile-first P2P file sharing solution enabling seamless connectivity and offline data exchange anywhere.",
-    icon: <Smartphone className="w-6 h-6 text-accent-cyan" />,
-    tags: ["Mobile", "P2P", "Offline Sync"],
+    title: "Quantum GPA",
+    description: "A specialized student tool for tracking and calculating CGPA with instant performance insights.",
+    icon: <GraduationCap className="w-6 h-6 text-accent-blue" />,
+    tags: ["Django", "Supabase", "Education"],
+    link: "https://quantum-gpa.vercel.app/",
     className: "md:col-span-1 md:row-span-1 h-[250px]"
   },
   {
     id: 4,
-    title: "AptenByte",
-    description: "A fully customizable Android keyboard with deep system integration and extensive personalization options.",
-    icon: <Keyboard className="w-6 h-6 text-white/50" />,
-    tags: ["Android", "Utility", "Custom IME"],
-    className: "md:col-span-2 md:row-span-1 h-[250px]"
+    title: "QR Penguin",
+    description: "A robust attendance platform using QR codes to automate tracking and reduce manual paperwork.",
+    icon: <QrCode className="w-6 h-6 text-green-400" />,
+    tags: ["Django", "QR Tech", "Reporting"],
+    link: "http://qrpenguin.site/",
+    className: "md:col-span-1 md:row-span-1 h-[250px]"
+  },
+  {
+    id: 5,
+    title: "Honey Pot System",
+    description: "An active defense system that detects, logs, and isolates malicious traffic through strategic decoy deployment.",
+    icon: <Shield className="w-6 h-6 text-red-400" />,
+    tags: ["Bash", "Linux", "CyberSec"],
+    link: "#",
+    className: "md:col-span-1 md:row-span-1 h-[250px]"
+  },
+  {
+    id: 6,
+    title: "OZ Grills",
+    description: "A premium digital storefront and menu showcase for a culinary brand, designed for seamless user interaction.",
+    icon: <Utensils className="w-6 h-6 text-orange-400" />,
+    tags: ["React", "Culinary", "UX Design"],
+    link: "https://oz-grills.vercel.app/",
+    className: "md:col-span-1 md:row-span-1 h-[250px]"
   }
 ];
 
@@ -57,15 +79,19 @@ export default function BentoGrid() {
   );
 }
 
-function ProjectCard({ title, description, icon, tags, className, index }) {
+function ProjectCard({ title, description, icon, tags, className, index, link }) {
   return (
-    <motion.div
+    <motion.a
+      href={link}
+      target="_blank"
+      rel="noopener noreferrer"
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ delay: index * 0.1, duration: 0.8, ease: "easeOut" }}
       whileHover={{ y: -5, scale: 1.01 }}
       className={`glass-card group relative p-8 rounded-[40px] flex flex-col justify-between overflow-hidden cursor-pointer ${className}`}
+      style={{ textDecoration: 'none' }}
     >
       <div className="absolute inset-0 bg-gradient-to-br from-white/[0.03] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
       
@@ -97,6 +123,6 @@ function ProjectCard({ title, description, icon, tags, className, index }) {
 
       {/* Subtle Glow Trail */}
       <div className="absolute -bottom-12 -right-12 w-64 h-64 bg-accent-blue/10 rounded-full blur-[80px] group-hover:bg-accent-blue/20 transition-all transition-duration-1000" />
-    </motion.div>
+    </motion.a>
   );
 }

@@ -146,30 +146,50 @@ function App() {
           <div className="project-grid">
             <div className="project-card">
               <div className="project-content">
-                <h3>Veloce</h3>
-                <p className="tech-stack">React | Tailwind | Leaflet | Firebase</p>
-                <p>A premium B2B logistics platform built for speed, visibility, and seamless dispatch coordination.</p>
+                <h3>Waddle</h3>
+                <p className="tech-stack">Electron | Python | P2P Networking</p>
+                <p>A landing and waitlist page for a mobile messaging and file-sharing app focusing on peer-to-peer (P2P) transfers without internet connectivity.</p>
+                <a href="https://waddle-waitlist-flax.vercel.app/" target="_blank" rel="noopener noreferrer" className="project-link">View Project →</a>
+              </div>
+            </div>
+            <div className="project-card">
+              <div className="project-content">
+                <h3>Quantum GPA</h3>
+                <p className="tech-stack">Django | Supabase | PostgreSQL</p>
+                <p>A specialized tool for students to calculate and track their Cumulative Grade Point Average (CGPA) with instant academic performance insights.</p>
+                <a href="https://quantum-gpa.vercel.app/" target="_blank" rel="noopener noreferrer" className="project-link">View Project →</a>
+              </div>
+            </div>
+            <div className="project-card">
+              <div className="project-content">
+                <h3>QR Penguin</h3>
+                <p className="tech-stack">Django | QR Integration | Render</p>
+                <p>A robust attendance management platform that utilizes QR code integration to automate tracking and reduce manual paperwork for organizations.</p>
+                <a href="http://qrpenguin.site/" target="_blank" rel="noopener noreferrer" className="project-link">View Project →</a>
+              </div>
+            </div>
+            <div className="project-card">
+              <div className="project-content">
+                <h3>OZ Grills</h3>
+                <p className="tech-stack">Vite | Tailwind | Digital Storefront</p>
+                <p>A web-based platform for a culinary brand, serving as a digital storefront and menu showcase for seamless customer interaction.</p>
+                <a href="https://oz-grills.vercel.app/" target="_blank" rel="noopener noreferrer" className="project-link">View Project →</a>
               </div>
             </div>
             <div className="project-card">
               <div className="project-content">
                 <h3>Medical AI Predictor</h3>
                 <p className="tech-stack">Python | EfficientNet | Streamlit</p>
-                <p>A data-driven healthcare tool that turns medical signals into actionable predictions with clear user workflows.</p>
+                <p>A data-driven healthcare project that uses machine learning to analyze medical signals and predict the likelihood of pancreatic cancer.</p>
+                <a href="https://github.com/PenguinCanCodeDev/pancreatic-cancer-prediction" target="_blank" rel="noopener noreferrer" className="project-link">View Code →</a>
               </div>
             </div>
             <div className="project-card">
               <div className="project-content">
-                <h3>Attendance System</h3>
-                <p className="tech-stack">Django | QR Integration | Supabase</p>
-                <p>A robust attendance platform that tracks users, reduces manual work, and keeps reporting transparent.</p>
-              </div>
-            </div>
-            <div className="project-card">
-              <div className="project-content">
-                <h3>HoneyPot Decoy</h3>
-                <p className="tech-stack">Bash | Linux | Networking</p>
-                <p>An active defense system that detects, logs, and isolates malicious traffic to protect core infrastructure.</p>
+                <h3>Honey Pot System</h3>
+                <p className="tech-stack">Bash | Linux | Network Security</p>
+                <p>An active defense system that detects, logs, and isolates malicious traffic to protect core infrastructure through strategic decoy deployment.</p>
+                <a href="#" className="project-link">Learn More →</a>
               </div>
             </div>
           </div>
