@@ -18,8 +18,9 @@ export default function Navbar() {
       
       <div className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
         <a href="#arsenal" className="hover:text-white transition-colors">The Arsenal</a>
+        <a href="#about" className="hover:text-white transition-colors">About</a>
         <a href="#vision" className="hover:text-white transition-colors">The Vision</a>
-        <a href="mailto:contact@penguinscancode.io" className="px-4 py-2 bg-white/5 border border-white/10 rounded-full hover:bg-white/10 transition-colors text-white">
+        <a href="mailto:penguinscancode@gmail.com" className="px-4 py-2 bg-white/5 border border-white/10 rounded-full hover:bg-white/10 transition-colors text-white">
           Contact
         </a>
       </div>

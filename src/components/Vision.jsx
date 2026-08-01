@@ -19,7 +19,7 @@ export default function Vision() {
           </div>
 
           <p className="text-xl md:text-3xl text-slate-400 font-medium leading-relaxed max-w-xl">
-            Success is the result of <span className="text-white">strategic execution</span> and an unwavering commitment to building software that creates <span className="text-white">real enterprise value</span>.
+            Success is the result of <span className="text-white">strategic execution</span> and an unwavering commitment to shipping software <span className="text-white">real people rely on</span> — not just things that demo well.
           </p>
         </motion.div>
 
@@ -36,9 +36,10 @@ export default function Vision() {
           
           <div className="space-y-8 relative z-10">
             <p className="text-lg md:text-2xl text-slate-300 leading-relaxed font-light">
-              From raw ideas to full-scale applications, the mission stays the same: build software that makes an impact and operates at the highest standard of engineering excellence.
+              From a CT-scan classifier with zero false negatives to a leadership app adopted by faculty, the
+              mission stays the same: ship things that work, not just things that demo well.
             </p>
-            
+
             <div className="pt-8 border-t border-white/10">
               <div className="flex items-center gap-4 text-white">
                 <div className="w-12 h-12 bg-accent-blue rounded-2xl flex items-center justify-center font-bold">
@@ -46,7 +47,7 @@ export default function Vision() {
                 </div>
                 <div>
                   <div className="font-bold">Penguins Can Code</div>
-                  <div className="text-sm text-slate-500">Elite Software Architecture</div>
+                  <div className="text-sm text-slate-500">9 products shipped, 1 studio</div>
                 </div>
               </div>
             </div>

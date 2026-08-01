@@ -41,14 +41,14 @@ export default function Hero() {
           variants={itemVariants}
           className="text-5xl md:text-8xl font-black tracking-tight leading-[0.9] text-white"
         >
-          Building <span className="bg-gradient-to-r from-accent-blue via-accent-cyan to-accent-purple bg-clip-text text-transparent">intelligent</span> systems and scalable solutions that drive real impact.
+          Building <span className="bg-gradient-to-r from-accent-blue via-accent-cyan to-accent-purple bg-clip-text text-transparent">intelligent</span> systems that people actually use — in labs, on campus, and in their pockets.
         </motion.h1>
 
-        <motion.p 
+        <motion.p
           variants={itemVariants}
           className="text-lg md:text-2xl text-slate-400 font-medium leading-relaxed max-w-2xl mx-auto"
         >
-          The mind behind <span className="text-white">Penguins Can Code</span>. Bridging machine learning, product engineering, and cyber security to deliver solutions that actually work.
+          The mind behind <span className="text-white">Penguins Can Code</span>. Nine shipped products spanning mobile apps, deployed machine learning, and a university system adopted by real faculty.
         </motion.p>
 
         <motion.div variants={itemVariants}>

@@ -1,5 +1,4 @@
-import { motion } from 'framer-motion';
-import { Mail, Globe, MessageSquare, Terminal } from 'lucide-react';
+import { Mail, Terminal } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -21,18 +20,9 @@ export default function Footer() {
            </p>
         </div>
 
-        <div className="space-y-6">
-          <div className="flex items-center gap-8 justify-center">
-            <a href="https://github.com/penguinscancode" className="hover:text-white transition-colors"><Terminal className="w-6 h-6" /></a>
-            <a href="mailto:contact@penguinscancode.io" className="hover:text-white transition-colors"><Mail className="w-6 h-6" /></a>
-            <a href="#" className="hover:text-white transition-colors"><Globe className="w-6 h-6" /></a>
-            <a href="#" className="hover:text-white transition-colors"><MessageSquare className="w-6 h-6" /></a>
-          </div>
-          <div className="flex flex-wrap gap-8 text-sm font-medium justify-center md:justify-end">
-            <a href="#" className="hover:text-white transition-colors">Privacy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms</a>
-            <a href="#" className="hover:text-white transition-colors">Status</a>
-          </div>
+        <div className="flex items-center gap-8 justify-center">
+          <a href="https://github.com/PenguinCanCodeDev" className="hover:text-white transition-colors"><Terminal className="w-6 h-6" /></a>
+          <a href="mailto:penguinscancode@gmail.com" className="hover:text-white transition-colors"><Mail className="w-6 h-6" /></a>
         </div>
       </div>
       
