@@ -1,18 +1,23 @@
-import Navbar from './components/Navbar';
+import Nav from './components/Nav';
 import Hero from './components/Hero';
-import About from './components/About';
-import BentoGrid from './components/BentoGrid';
-import Vision from './components/Vision';
+import StatBand from './components/StatBand';
+import Work from './components/Work';
+import Story from './components/Story';
+import Contact from './components/Contact';
 import Footer from './components/Footer';
+import { useRevealOnScroll } from './hooks/useRevealOnScroll';
 
 function App() {
+  useRevealOnScroll();
+
   return (
-    <div className="min-h-screen bg-dark-950 text-white overflow-x-hidden">
-      <Navbar />
+    <div>
+      <Nav />
       <Hero />
-      <About />
-      <BentoGrid />
-      <Vision />
+      <StatBand />
+      <Work />
+      <Story />
+      <Contact />
       <Footer />
     </div>
   );

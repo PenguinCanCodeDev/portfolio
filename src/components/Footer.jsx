@@ -1,33 +1,22 @@
-import { Mail, Terminal } from 'lucide-react';
+function smoothScroll(e, href) {
+  const target = document.querySelector(href);
+  if (!target) return;
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
-  
+  const year = new Date().getFullYear();
   return (
-    <footer className="py-24 px-6 md:px-12 bg-dark-950 border-t border-white/5">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12 text-slate-500">
-        <div className="flex flex-col gap-4 text-center md:text-left">
-          <div className="flex items-center gap-2 justify-center md:justify-start">
-             <div className="w-10 h-10 bg-white/5 border border-white/10 rounded-xl flex items-center justify-center font-bold text-white">
-                P
-             </div>
-             <span className="text-2xl font-black tracking-tighter text-white">
-                Penguins Can Code
-             </span>
-          </div>
-           <p className="text-sm max-w-xs leading-relaxed">
-             Building the next generation of software with precision and purpose. Every line of code matters.
-           </p>
-        </div>
-
-        <div className="flex items-center gap-8 justify-center">
-          <a href="https://github.com/PenguinCanCodeDev" className="hover:text-white transition-colors"><Terminal className="w-6 h-6" /></a>
-          <a href="mailto:penguinscancode@gmail.com" className="hover:text-white transition-colors"><Mail className="w-6 h-6" /></a>
-        </div>
-      </div>
-      
-      <div className="max-w-7xl mx-auto mt-24 pt-8 border-t border-white/5 text-center text-xs tracking-widest text-white/10 uppercase">
-        © {currentYear} Penguins Can Code. All rights reserved. Built with precision.
+    <footer className="foot">
+      <div className="wrap">
+        <span>
+          © {year} Imiefan Iro-Aghedo · Penguins Can Code ·{' '}
+          <a href="mailto:penguinscancode@gmail.com">penguinscancode@gmail.com</a>
+        </span>
+        <a href="#top" className="totop" aria-label="Back to top" onClick={(e) => smoothScroll(e, '#top')}>
+          ↑
+        </a>
       </div>
     </footer>
   );
