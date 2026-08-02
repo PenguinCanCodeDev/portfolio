@@ -227,7 +227,10 @@ export const projects = [
     tag: '★ Case study 07 · QR Penguin',
     title: 'QR-code attendance, without the paperwork',
     lead: 'A QR/barcode-based attendance system for universities: students scan in per course, lecturers get a live dashboard of who showed up.',
-    offline: true,
+    band: [
+      { n: '891', l: 'total registered students' },
+      { n: '16,000+', l: 'attendance records logged' },
+    ],
     images: [
       { src: '/proof/qrpenguin/screenshot-1.png' },
       { src: '/proof/qrpenguin/screenshot-2.png' },
@@ -247,8 +250,8 @@ export const projects = [
       {
         title: 'The Result',
         items: [
-          'A real, working attendance system used across multiple courses.',
-          'Currently offline for maintenance. One of my earliest projects, next in line for a rebuild.',
+          '891 students registered, with over 16,000 attendance records logged across multiple courses.',
+          'A real, working attendance system, actively used, not a prototype.',
         ],
       },
     ],
@@ -291,8 +294,7 @@ export const projects = [
     name: 'LSC / L300',
     tag: '★ Case study 09 · LSC / L300',
     title: "The app my university's leadership program actually adopted",
-    lead: "A companion app for Benson Idahosa University's Leadership 300 (L300) program, keeping every \"L300 Champion\" updated on sessions and announcements. I led the team and built the backend, alongside Uche and Ayo.",
-    offline: true,
+    lead: "A companion app for Benson Idahosa University's Leadership 300 (L300) program, keeping every \"L300 Champion\" updated on sessions and announcements. I was team lead and part of the backend development team.",
     images: [
       { src: '/proof/lsc-l300/flyer.png', caption: 'Launch flyer' },
       { src: '/proof/lsc-l300/updates.png', caption: 'Updates feed' },
@@ -305,7 +307,7 @@ export const projects = [
       {
         title: 'The Approach',
         items: [
-          'Led a small team (myself, Uche, and Ayo) building the backend: session updates, notifications, and an in-app messaging system.',
+          'Led the team\'s direction and contributed to the backend: session updates, notifications, and an in-app messaging system.',
           "Designed to be the one place L300 Champions check for what's coming up.",
         ],
       },
@@ -313,7 +315,7 @@ export const projects = [
         title: 'The Result',
         items: [
           'Adopted by faculty for the 2026/2027 program cohort, a real institution choosing to run on software I helped lead.',
-          'Currently offline between cohorts.',
+          'Ready to ship for the 2026/2027 academic session.',
         ],
       },
     ],

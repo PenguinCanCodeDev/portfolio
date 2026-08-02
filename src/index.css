@@ -477,7 +477,7 @@ button {
 /* ---------- CASE IMAGE STRIP ---------- */
 .shots {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   gap: 20px;
   margin-top: 28px;
 }
@@ -486,6 +486,8 @@ button {
   border: 1px solid var(--line);
   border-radius: var(--r-sm);
   overflow: hidden;
+  flex: 1 1 260px;
+  max-width: 340px;
 }
 .shots img {
   width: 100%;
